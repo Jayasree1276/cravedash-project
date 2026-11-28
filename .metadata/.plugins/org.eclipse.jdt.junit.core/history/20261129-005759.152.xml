@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><testrun name="orderservice" project="orderservice" tests="4" started="4" failures="1" errors="0" ignored="0">
+  <testsuite name="soa.service.OrdersServiceTest" time="1.879" displayname="OrdersServiceTest" uniqueid="[engine:junit-jupiter]/[class:soa.service.OrdersServiceTest]">
+    <testcase name="testPlaceOrderWithMissingItems" classname="soa.service.OrdersServiceTest" time="1.829" displayname="testPlaceOrderWithMissingItems()" uniqueid="[engine:junit-jupiter]/[class:soa.service.OrdersServiceTest]/[method:testPlaceOrderWithMissingItems()]"/>
+    <testcase name="testPlaceOrder" classname="soa.service.OrdersServiceTest" time="0.037" displayname="testPlaceOrder()" uniqueid="[engine:junit-jupiter]/[class:soa.service.OrdersServiceTest]/[method:testPlaceOrder()]">
+      <failure>Wanted but not invoked:
+OR.save(soa.model.Orders@1c6c6f24);
+-&gt; at soa.service.OrdersServiceTest.testPlaceOrder(OrdersServiceTest.java:64)
+Actually, there were zero interactions with this mock.
+&#13;
+	at soa.service.OrdersServiceTest.testPlaceOrder(OrdersServiceTest.java:64)&#13;
+&#13;
+</failure>
+    </testcase>
+    <testcase name="testGetAllOrders" classname="soa.service.OrdersServiceTest" time="0.012" displayname="testGetAllOrders()" uniqueid="[engine:junit-jupiter]/[class:soa.service.OrdersServiceTest]/[method:testGetAllOrders()]"/>
+  </testsuite>
+  <testsuite name="soa.OrderserviceApplicationTests" time="0.016" displayname="OrderserviceApplicationTests" uniqueid="[engine:junit-jupiter]/[class:soa.OrderserviceApplicationTests]">
+    <testcase name="contextLoads" classname="soa.OrderserviceApplicationTests" time="0.016" displayname="contextLoads()" uniqueid="[engine:junit-jupiter]/[class:soa.OrderserviceApplicationTests]/[method:contextLoads()]"/>
+  </testsuite>
+</testrun>
